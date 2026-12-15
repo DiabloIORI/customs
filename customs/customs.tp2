@@ -11,6 +11,15 @@ LANGUAGE
     ~customs/tra/english/taerom.tra~
     ~customs/tra/english/thalan.tra~
     ~customs/tra/english/halbaz.tra~
+
+LANGUAGE
+    ~Simplified Chinese~
+    ~schinese~
+    ~customs/tra/schinese/items.tra~
+    ~customs/tra/schinese/setup.tra~
+    ~customs/tra/schinese/taerom.tra~
+    ~customs/tra/schinese/thalan.tra~
+    ~customs/tra/schinese/halbaz.tra~
 	
 LANGUAGE
     ~Français~
